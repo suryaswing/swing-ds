@@ -1,237 +1,105 @@
 class AppDimensions {
-  /// --type-desktop-h1:size
-  static const dimensionTypographyDesktopHeadingH1Size = 48;
+  /// --ads-gap-14
+  static const dimensionSpacingAds14 = 14;
 
-  /// --type-desktop-h1:line-height
-  static const dimensionTypographyDesktopHeadingH1LineHeight = 56;
+  /// --space-0
+  static const dimensionSpacingScale0 = 0;
 
-  /// --type-desktop-h1:letter-spacing
-  /// -2% of 48px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopHeadingH1LetterSpacing = -0.96;
+  /// --space-4
+  static const dimensionSpacingScale4 = 4;
 
-  /// --type-desktop-h1:paragraph-spacing
-  static const dimensionTypographyDesktopHeadingH1ParagraphSpacing = 32;
+  /// --space-8
+  static const dimensionSpacingScale8 = 8;
 
-  /// --type-desktop-h2:size
-  static const dimensionTypographyDesktopHeadingH2Size = 40;
+  /// --space-12
+  static const dimensionSpacingScale12 = 12;
 
-  /// --type-desktop-h2:line-height
-  static const dimensionTypographyDesktopHeadingH2LineHeight = 48;
+  /// --space-16
+  static const dimensionSpacingScale16 = 16;
 
-  /// --type-desktop-h2:letter-spacing
-  /// -2% of 40px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopHeadingH2LetterSpacing = -0.8;
+  /// --space-24
+  static const dimensionSpacingScale24 = 24;
 
-  /// --type-desktop-h2:paragraph-spacing
-  static const dimensionTypographyDesktopHeadingH2ParagraphSpacing = 32;
+  /// --space-32
+  static const dimensionSpacingScale32 = 32;
 
-  /// --type-desktop-h3:size
-  static const dimensionTypographyDesktopHeadingH3Size = 32;
+  /// --space-40
+  static const dimensionSpacingScale40 = 40;
 
-  /// --type-desktop-h3:line-height
-  static const dimensionTypographyDesktopHeadingH3LineHeight = 40;
+  /// --space-48
+  static const dimensionSpacingScale48 = 48;
 
-  /// --type-desktop-h3:letter-spacing
-  /// -2% of 32px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopHeadingH3LetterSpacing = -0.64;
+  /// --space-64
+  static const dimensionSpacingScale64 = 64;
 
-  /// --type-desktop-h3:paragraph-spacing
-  static const dimensionTypographyDesktopHeadingH3ParagraphSpacing = 24;
+  /// --space-96
+  static const dimensionSpacingScale96 = 96;
 
-  /// --type-desktop-h4:size
-  static const dimensionTypographyDesktopHeadingH4Size = 24;
+  /// --gap-tight
+  static const dimensionSpacingGapTight = 4;
 
-  /// --type-desktop-h4:line-height
-  static const dimensionTypographyDesktopHeadingH4LineHeight = 32;
+  /// --gap-related
+  static const dimensionSpacingGapRelated = 8;
 
-  /// --type-desktop-h4:letter-spacing
-  /// -2% of 24px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopHeadingH4LetterSpacing = -0.48;
+  /// --gap-group
+  static const dimensionSpacingGapGroup = 16;
 
-  /// --type-desktop-h4:paragraph-spacing
-  static const dimensionTypographyDesktopHeadingH4ParagraphSpacing = 16;
+  /// --gap-section
+  static const dimensionSpacingGapSection = 32;
 
-  /// --type-desktop-h5:size
-  static const dimensionTypographyDesktopHeadingH5Size = 20;
+  /// --page-x
+  static const dimensionSpacingPageX = 24;
 
-  /// --type-desktop-h5:line-height
-  static const dimensionTypographyDesktopHeadingH5LineHeight = 28;
+  /// --page-top
+  static const dimensionSpacingPageTop = 24;
 
-  /// --type-desktop-h5:letter-spacing
-  /// -2% of 20px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopHeadingH5LetterSpacing = -0.4;
+  /// --page-bottom
+  static const dimensionSpacingPageBottom = 48;
 
-  /// --type-desktop-h5:paragraph-spacing
-  static const dimensionTypographyDesktopHeadingH5ParagraphSpacing = 16;
+  /// --inset-card
+  static const dimensionSpacingInsetCard = 16;
 
-  /// --type-desktop-h6:size
-  static const dimensionTypographyDesktopHeadingH6Size = 16;
+  /// --inset-row-y
+  static const dimensionSpacingInsetRowY = 12;
 
-  /// --type-desktop-h6:line-height
-  static const dimensionTypographyDesktopHeadingH6LineHeight = 22;
+  /// --inset-row-x
+  static const dimensionSpacingInsetRowX = 24;
 
-  /// --type-desktop-h6:letter-spacing
-  /// -2% of 16px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopHeadingH6LetterSpacing = -0.32;
+  /// --inset-chip-y
+  static const dimensionSpacingInsetChipY = 4;
 
-  /// --type-desktop-h6:paragraph-spacing
-  static const dimensionTypographyDesktopHeadingH6ParagraphSpacing = 12;
+  /// --inset-chip-x
+  static const dimensionSpacingInsetChipX = 8;
 
-  /// --type-desktop-s1:size
-  static const dimensionTypographyDesktopSubheadingRegularS1Size = 20;
+  /// --inset-banner:y
+  static const dimensionSpacingInsetBannerY = 12;
 
-  /// --type-desktop-s1:line-height
-  static const dimensionTypographyDesktopSubheadingRegularS1LineHeight = 30;
+  /// --inset-banner:x
+  static const dimensionSpacingInsetBannerX = 16;
 
-  /// --type-desktop-s1:letter-spacing
-  /// 0% of 20px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopSubheadingRegularS1LetterSpacing = 0;
+  /// --bar-pad:top
+  /// env(safe-area-inset-*) counts as 0 on the canvas. Add the device safe area (iPhone home indicator 34) yourself when a frame shows it.
+  static const dimensionSpacingBarTop = 16;
 
-  /// --type-desktop-s1:paragraph-spacing
-  static const dimensionTypographyDesktopSubheadingRegularS1ParagraphSpacing = 16;
+  /// --bar-pad:x
+  /// env(safe-area-inset-*) counts as 0 on the canvas. Add the device safe area (iPhone home indicator 34) yourself when a frame shows it.
+  static const dimensionSpacingBarX = 24;
 
-  /// --type-desktop-s2:size
-  static const dimensionTypographyDesktopSubheadingRegularS2Size = 18;
+  /// --bar-pad:bottom
+  /// env(safe-area-inset-*) counts as 0 on the canvas. Add the device safe area (iPhone home indicator 34) yourself when a frame shows it.
+  static const dimensionSpacingBarBottom = 32;
 
-  /// --type-desktop-s2:line-height
-  static const dimensionTypographyDesktopSubheadingRegularS2LineHeight = 26;
+  /// --sheet-pad:top
+  /// env(safe-area-inset-*) counts as 0 on the canvas. Add the device safe area (iPhone home indicator 34) yourself when a frame shows it.
+  static const dimensionSpacingSheetTop = 32;
 
-  /// --type-desktop-s2:letter-spacing
-  /// 0% of 18px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopSubheadingRegularS2LetterSpacing = 0;
+  /// --sheet-pad:x
+  /// env(safe-area-inset-*) counts as 0 on the canvas. Add the device safe area (iPhone home indicator 34) yourself when a frame shows it.
+  static const dimensionSpacingSheetX = 24;
 
-  /// --type-desktop-s2:paragraph-spacing
-  static const dimensionTypographyDesktopSubheadingRegularS2ParagraphSpacing = 16;
-
-  /// --type-desktop-s3:size
-  static const dimensionTypographyDesktopSubheadingRegularS3Size = 16;
-
-  /// --type-desktop-s3:line-height
-  static const dimensionTypographyDesktopSubheadingRegularS3LineHeight = 24;
-
-  /// --type-desktop-s3:letter-spacing
-  /// 0% of 16px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopSubheadingRegularS3LetterSpacing = 0;
-
-  /// --type-desktop-s3:paragraph-spacing
-  static const dimensionTypographyDesktopSubheadingRegularS3ParagraphSpacing = 16;
-
-  /// --type-desktop-s1s:size
-  static const dimensionTypographyDesktopSubheadingSemiboldS1Size = 20;
-
-  /// --type-desktop-s1s:line-height
-  static const dimensionTypographyDesktopSubheadingSemiboldS1LineHeight = 30;
-
-  /// --type-desktop-s1s:letter-spacing
-  /// 0% of 20px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopSubheadingSemiboldS1LetterSpacing = 0;
-
-  /// --type-desktop-s1s:paragraph-spacing
-  static const dimensionTypographyDesktopSubheadingSemiboldS1ParagraphSpacing = 16;
-
-  /// --type-desktop-s2s:size
-  static const dimensionTypographyDesktopSubheadingSemiboldS2Size = 18;
-
-  /// --type-desktop-s2s:line-height
-  static const dimensionTypographyDesktopSubheadingSemiboldS2LineHeight = 26;
-
-  /// --type-desktop-s2s:letter-spacing
-  /// 0% of 18px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopSubheadingSemiboldS2LetterSpacing = 0;
-
-  /// --type-desktop-s2s:paragraph-spacing
-  static const dimensionTypographyDesktopSubheadingSemiboldS2ParagraphSpacing = 16;
-
-  /// --type-desktop-s3s:size
-  static const dimensionTypographyDesktopSubheadingSemiboldS3Size = 16;
-
-  /// --type-desktop-s3s:line-height
-  static const dimensionTypographyDesktopSubheadingSemiboldS3LineHeight = 24;
-
-  /// --type-desktop-s3s:letter-spacing
-  /// 0% of 16px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopSubheadingSemiboldS3LetterSpacing = 0;
-
-  /// --type-desktop-s3s:paragraph-spacing
-  static const dimensionTypographyDesktopSubheadingSemiboldS3ParagraphSpacing = 16;
-
-  /// --type-desktop-b1:size
-  static const dimensionTypographyDesktopBodyRegularB1Size = 16;
-
-  /// --type-desktop-b1:line-height
-  static const dimensionTypographyDesktopBodyRegularB1LineHeight = 26;
-
-  /// --type-desktop-b1:letter-spacing
-  /// 2% of 16px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopBodyRegularB1LetterSpacing = 0.32;
-
-  /// --type-desktop-b1:paragraph-spacing
-  static const dimensionTypographyDesktopBodyRegularB1ParagraphSpacing = 16;
-
-  /// --type-desktop-b2:size
-  static const dimensionTypographyDesktopBodyRegularB2Size = 14;
-
-  /// --type-desktop-b2:line-height
-  static const dimensionTypographyDesktopBodyRegularB2LineHeight = 22;
-
-  /// --type-desktop-b2:letter-spacing
-  /// 2% of 14px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopBodyRegularB2LetterSpacing = 0.28;
-
-  /// --type-desktop-b2:paragraph-spacing
-  static const dimensionTypographyDesktopBodyRegularB2ParagraphSpacing = 12;
-
-  /// --type-desktop-b3:size
-  static const dimensionTypographyDesktopBodyRegularB3Size = 12;
-
-  /// --type-desktop-b3:line-height
-  static const dimensionTypographyDesktopBodyRegularB3LineHeight = 18;
-
-  /// --type-desktop-b3:letter-spacing
-  /// 2% of 12px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopBodyRegularB3LetterSpacing = 0.24;
-
-  /// --type-desktop-b3:paragraph-spacing
-  static const dimensionTypographyDesktopBodyRegularB3ParagraphSpacing = 12;
-
-  /// --type-desktop-b1s:size
-  static const dimensionTypographyDesktopBodySemiboldB1Size = 16;
-
-  /// --type-desktop-b1s:line-height
-  static const dimensionTypographyDesktopBodySemiboldB1LineHeight = 26;
-
-  /// --type-desktop-b1s:letter-spacing
-  /// 2% of 16px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopBodySemiboldB1LetterSpacing = 0.32;
-
-  /// --type-desktop-b1s:paragraph-spacing
-  static const dimensionTypographyDesktopBodySemiboldB1ParagraphSpacing = 16;
-
-  /// --type-desktop-b2s:size
-  static const dimensionTypographyDesktopBodySemiboldB2Size = 14;
-
-  /// --type-desktop-b2s:line-height
-  static const dimensionTypographyDesktopBodySemiboldB2LineHeight = 22;
-
-  /// --type-desktop-b2s:letter-spacing
-  /// 2% of 14px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopBodySemiboldB2LetterSpacing = 0.28;
-
-  /// --type-desktop-b2s:paragraph-spacing
-  static const dimensionTypographyDesktopBodySemiboldB2ParagraphSpacing = 12;
-
-  /// --type-desktop-b3s:size
-  static const dimensionTypographyDesktopBodySemiboldB3Size = 12;
-
-  /// --type-desktop-b3s:line-height
-  static const dimensionTypographyDesktopBodySemiboldB3LineHeight = 18;
-
-  /// --type-desktop-b3s:letter-spacing
-  /// 2% of 12px, in px because Figma variables have no percent
-  static const dimensionTypographyDesktopBodySemiboldB3LetterSpacing = 0.24;
-
-  /// --type-desktop-b3s:paragraph-spacing
-  static const dimensionTypographyDesktopBodySemiboldB3ParagraphSpacing = 12;
+  /// --sheet-pad:bottom
+  /// env(safe-area-inset-*) counts as 0 on the canvas. Add the device safe area (iPhone home indicator 34) yourself when a frame shows it.
+  static const dimensionSpacingSheetBottom = 32;
 
   /// --fw-regular
   static const dimensionTypographyWeightRegular = 400;
@@ -565,113 +433,251 @@ class AppDimensions {
   /// 4% of 8px, in px because Figma variables have no percent
   static const dimensionTypographyLabelSmallLetterSpacing = 0.32;
 
-  /// --space-0
-  static const dimensionSpacingScale0 = 0;
+  /// --type-desktop-b2s:size
+  static const dimensionTypographyDesktopBodySemiboldB2Size = 14;
 
-  /// --space-4
-  static const dimensionSpacingScale4 = 4;
+  /// --type-desktop-b2s:line-height
+  static const dimensionTypographyDesktopBodySemiboldB2LineHeight = 22;
 
-  /// --space-8
-  static const dimensionSpacingScale8 = 8;
+  /// --type-desktop-b2s:letter-spacing
+  /// 2% of 14px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopBodySemiboldB2LetterSpacing = 0.28;
 
-  /// --space-12
-  static const dimensionSpacingScale12 = 12;
+  /// --type-desktop-b2s:paragraph-spacing
+  static const dimensionTypographyDesktopBodySemiboldB2ParagraphSpacing = 12;
 
-  /// --space-16
-  static const dimensionSpacingScale16 = 16;
+  /// --type-desktop-b1s:size
+  static const dimensionTypographyDesktopBodySemiboldB1Size = 16;
 
-  /// --space-24
-  static const dimensionSpacingScale24 = 24;
+  /// --type-desktop-b1s:line-height
+  static const dimensionTypographyDesktopBodySemiboldB1LineHeight = 26;
 
-  /// --space-32
-  static const dimensionSpacingScale32 = 32;
+  /// --type-desktop-b1s:letter-spacing
+  /// 2% of 16px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopBodySemiboldB1LetterSpacing = 0.32;
 
-  /// --space-40
-  static const dimensionSpacingScale40 = 40;
+  /// --type-desktop-b1s:paragraph-spacing
+  static const dimensionTypographyDesktopBodySemiboldB1ParagraphSpacing = 16;
 
-  /// --space-48
-  static const dimensionSpacingScale48 = 48;
+  /// --type-desktop-b3s:size
+  static const dimensionTypographyDesktopBodySemiboldB3Size = 12;
 
-  /// --space-64
-  static const dimensionSpacingScale64 = 64;
+  /// --type-desktop-b3s:line-height
+  static const dimensionTypographyDesktopBodySemiboldB3LineHeight = 18;
 
-  /// --space-96
-  static const dimensionSpacingScale96 = 96;
+  /// --type-desktop-b3s:letter-spacing
+  /// 2% of 12px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopBodySemiboldB3LetterSpacing = 0.24;
 
-  /// --gap-tight
-  static const dimensionSpacingGapTight = 4;
+  /// --type-desktop-b3s:paragraph-spacing
+  static const dimensionTypographyDesktopBodySemiboldB3ParagraphSpacing = 12;
 
-  /// --gap-related
-  static const dimensionSpacingGapRelated = 8;
+  /// --type-desktop-b3:size
+  static const dimensionTypographyDesktopBodyRegularB3Size = 12;
 
-  /// --gap-group
-  static const dimensionSpacingGapGroup = 16;
+  /// --type-desktop-b3:line-height
+  static const dimensionTypographyDesktopBodyRegularB3LineHeight = 18;
 
-  /// --gap-section
-  static const dimensionSpacingGapSection = 32;
+  /// --type-desktop-b3:letter-spacing
+  /// 2% of 12px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopBodyRegularB3LetterSpacing = 0.24;
 
-  /// --page-x
-  static const dimensionSpacingPageX = 24;
+  /// --type-desktop-b3:paragraph-spacing
+  static const dimensionTypographyDesktopBodyRegularB3ParagraphSpacing = 12;
 
-  /// --page-top
-  static const dimensionSpacingPageTop = 24;
+  /// --type-desktop-b1:size
+  static const dimensionTypographyDesktopBodyRegularB1Size = 16;
 
-  /// --page-bottom
-  static const dimensionSpacingPageBottom = 48;
+  /// --type-desktop-b1:line-height
+  static const dimensionTypographyDesktopBodyRegularB1LineHeight = 26;
 
-  /// --inset-card
-  static const dimensionSpacingInsetCard = 16;
+  /// --type-desktop-b1:letter-spacing
+  /// 2% of 16px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopBodyRegularB1LetterSpacing = 0.32;
 
-  /// --inset-row-y
-  static const dimensionSpacingInsetRowY = 12;
+  /// --type-desktop-b1:paragraph-spacing
+  static const dimensionTypographyDesktopBodyRegularB1ParagraphSpacing = 16;
 
-  /// --inset-row-x
-  static const dimensionSpacingInsetRowX = 24;
+  /// --type-desktop-b2:size
+  static const dimensionTypographyDesktopBodyRegularB2Size = 14;
 
-  /// --inset-chip-y
-  static const dimensionSpacingInsetChipY = 4;
+  /// --type-desktop-b2:line-height
+  static const dimensionTypographyDesktopBodyRegularB2LineHeight = 22;
 
-  /// --inset-chip-x
-  static const dimensionSpacingInsetChipX = 8;
+  /// --type-desktop-b2:letter-spacing
+  /// 2% of 14px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopBodyRegularB2LetterSpacing = 0.28;
 
-  /// --inset-banner:y
-  static const dimensionSpacingInsetBannerY = 12;
+  /// --type-desktop-b2:paragraph-spacing
+  static const dimensionTypographyDesktopBodyRegularB2ParagraphSpacing = 12;
 
-  /// --inset-banner:x
-  static const dimensionSpacingInsetBannerX = 16;
+  /// --type-desktop-h5:size
+  static const dimensionTypographyDesktopHeadingH5Size = 20;
 
-  /// --bar-pad:top
-  /// env(safe-area-inset-*) counts as 0 on the canvas. Add the device safe area (iPhone home indicator 34) yourself when a frame shows it.
-  static const dimensionSpacingBarTop = 16;
+  /// --type-desktop-h5:line-height
+  static const dimensionTypographyDesktopHeadingH5LineHeight = 28;
 
-  /// --bar-pad:x
-  /// env(safe-area-inset-*) counts as 0 on the canvas. Add the device safe area (iPhone home indicator 34) yourself when a frame shows it.
-  static const dimensionSpacingBarX = 24;
+  /// --type-desktop-h5:letter-spacing
+  /// -2% of 20px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopHeadingH5LetterSpacing = -0.4;
 
-  /// --bar-pad:bottom
-  /// env(safe-area-inset-*) counts as 0 on the canvas. Add the device safe area (iPhone home indicator 34) yourself when a frame shows it.
-  static const dimensionSpacingBarBottom = 32;
+  /// --type-desktop-h5:paragraph-spacing
+  static const dimensionTypographyDesktopHeadingH5ParagraphSpacing = 16;
 
-  /// --sheet-pad:top
-  /// env(safe-area-inset-*) counts as 0 on the canvas. Add the device safe area (iPhone home indicator 34) yourself when a frame shows it.
-  static const dimensionSpacingSheetTop = 32;
+  /// --type-desktop-h1:size
+  static const dimensionTypographyDesktopHeadingH1Size = 48;
 
-  /// --sheet-pad:x
-  /// env(safe-area-inset-*) counts as 0 on the canvas. Add the device safe area (iPhone home indicator 34) yourself when a frame shows it.
-  static const dimensionSpacingSheetX = 24;
+  /// --type-desktop-h1:line-height
+  static const dimensionTypographyDesktopHeadingH1LineHeight = 56;
 
-  /// --sheet-pad:bottom
-  /// env(safe-area-inset-*) counts as 0 on the canvas. Add the device safe area (iPhone home indicator 34) yourself when a frame shows it.
-  static const dimensionSpacingSheetBottom = 32;
+  /// --type-desktop-h1:letter-spacing
+  /// -2% of 48px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopHeadingH1LetterSpacing = -0.96;
 
-  /// --ads-gap-14
-  static const dimensionSpacingAds14 = 14;
+  /// --type-desktop-h1:paragraph-spacing
+  static const dimensionTypographyDesktopHeadingH1ParagraphSpacing = 32;
+
+  /// --type-desktop-h3:size
+  static const dimensionTypographyDesktopHeadingH3Size = 32;
+
+  /// --type-desktop-h3:line-height
+  static const dimensionTypographyDesktopHeadingH3LineHeight = 40;
+
+  /// --type-desktop-h3:letter-spacing
+  /// -2% of 32px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopHeadingH3LetterSpacing = -0.64;
+
+  /// --type-desktop-h3:paragraph-spacing
+  static const dimensionTypographyDesktopHeadingH3ParagraphSpacing = 24;
+
+  /// --type-desktop-h6:size
+  static const dimensionTypographyDesktopHeadingH6Size = 16;
+
+  /// --type-desktop-h6:line-height
+  static const dimensionTypographyDesktopHeadingH6LineHeight = 22;
+
+  /// --type-desktop-h6:letter-spacing
+  /// -2% of 16px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopHeadingH6LetterSpacing = -0.32;
+
+  /// --type-desktop-h6:paragraph-spacing
+  static const dimensionTypographyDesktopHeadingH6ParagraphSpacing = 12;
+
+  /// --type-desktop-h2:size
+  static const dimensionTypographyDesktopHeadingH2Size = 40;
+
+  /// --type-desktop-h2:line-height
+  static const dimensionTypographyDesktopHeadingH2LineHeight = 48;
+
+  /// --type-desktop-h2:letter-spacing
+  /// -2% of 40px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopHeadingH2LetterSpacing = -0.8;
+
+  /// --type-desktop-h2:paragraph-spacing
+  static const dimensionTypographyDesktopHeadingH2ParagraphSpacing = 32;
+
+  /// --type-desktop-h4:size
+  static const dimensionTypographyDesktopHeadingH4Size = 24;
+
+  /// --type-desktop-h4:line-height
+  static const dimensionTypographyDesktopHeadingH4LineHeight = 32;
+
+  /// --type-desktop-h4:letter-spacing
+  /// -2% of 24px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopHeadingH4LetterSpacing = -0.48;
+
+  /// --type-desktop-h4:paragraph-spacing
+  static const dimensionTypographyDesktopHeadingH4ParagraphSpacing = 16;
+
+  /// --type-desktop-s2:size
+  static const dimensionTypographyDesktopSubheadingRegularS2Size = 18;
+
+  /// --type-desktop-s2:line-height
+  static const dimensionTypographyDesktopSubheadingRegularS2LineHeight = 26;
+
+  /// --type-desktop-s2:letter-spacing
+  /// 0% of 18px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopSubheadingRegularS2LetterSpacing = 0;
+
+  /// --type-desktop-s2:paragraph-spacing
+  static const dimensionTypographyDesktopSubheadingRegularS2ParagraphSpacing = 16;
+
+  /// --type-desktop-s3:size
+  static const dimensionTypographyDesktopSubheadingRegularS3Size = 16;
+
+  /// --type-desktop-s3:line-height
+  static const dimensionTypographyDesktopSubheadingRegularS3LineHeight = 24;
+
+  /// --type-desktop-s3:letter-spacing
+  /// 0% of 16px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopSubheadingRegularS3LetterSpacing = 0;
+
+  /// --type-desktop-s3:paragraph-spacing
+  static const dimensionTypographyDesktopSubheadingRegularS3ParagraphSpacing = 16;
+
+  /// --type-desktop-s1:size
+  static const dimensionTypographyDesktopSubheadingRegularS1Size = 20;
+
+  /// --type-desktop-s1:line-height
+  static const dimensionTypographyDesktopSubheadingRegularS1LineHeight = 30;
+
+  /// --type-desktop-s1:letter-spacing
+  /// 0% of 20px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopSubheadingRegularS1LetterSpacing = 0;
+
+  /// --type-desktop-s1:paragraph-spacing
+  static const dimensionTypographyDesktopSubheadingRegularS1ParagraphSpacing = 16;
+
+  /// --type-desktop-s1s:size
+  static const dimensionTypographyDesktopSubheadingSemiboldS1Size = 20;
+
+  /// --type-desktop-s1s:line-height
+  static const dimensionTypographyDesktopSubheadingSemiboldS1LineHeight = 30;
+
+  /// --type-desktop-s1s:letter-spacing
+  /// 0% of 20px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopSubheadingSemiboldS1LetterSpacing = 0;
+
+  /// --type-desktop-s1s:paragraph-spacing
+  static const dimensionTypographyDesktopSubheadingSemiboldS1ParagraphSpacing = 16;
+
+  /// --type-desktop-s3s:size
+  static const dimensionTypographyDesktopSubheadingSemiboldS3Size = 16;
+
+  /// --type-desktop-s3s:line-height
+  static const dimensionTypographyDesktopSubheadingSemiboldS3LineHeight = 24;
+
+  /// --type-desktop-s3s:letter-spacing
+  /// 0% of 16px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopSubheadingSemiboldS3LetterSpacing = 0;
+
+  /// --type-desktop-s3s:paragraph-spacing
+  static const dimensionTypographyDesktopSubheadingSemiboldS3ParagraphSpacing = 16;
+
+  /// --type-desktop-s2s:size
+  static const dimensionTypographyDesktopSubheadingSemiboldS2Size = 18;
+
+  /// --type-desktop-s2s:line-height
+  static const dimensionTypographyDesktopSubheadingSemiboldS2LineHeight = 26;
+
+  /// --type-desktop-s2s:letter-spacing
+  /// 0% of 18px, in px because Figma variables have no percent
+  static const dimensionTypographyDesktopSubheadingSemiboldS2LetterSpacing = 0;
+
+  /// --type-desktop-s2s:paragraph-spacing
+  static const dimensionTypographyDesktopSubheadingSemiboldS2ParagraphSpacing = 16;
 
   /// --header-h
   static const dimensionSizeHeaderHeight = 56;
 
   /// --tap-min
   static const dimensionSizeTapMin = 44;
+
+  /// --ads-radius-4
+  static const dimensionBorderRadius4 = 4;
+
+  /// --ads-radius-6
+  static const dimensionBorderRadius6 = 6;
 
   /// --radius-8
   static const dimensionBorderRadius8 = 8;
@@ -682,14 +688,12 @@ class AppDimensions {
   /// --radius-16
   static const dimensionBorderRadius16 = 16;
 
+  static const dimensionBorderRadius24 = 24;
+
+  static const dimensionBorderRadius32 = 32;
+
   /// --radius-full
   static const dimensionBorderRadiusFull = 9999;
-
-  /// --ads-radius-4
-  static const dimensionBorderRadius4 = 4;
-
-  /// --ads-radius-6
-  static const dimensionBorderRadius6 = 6;
 
   /// --z-behind
   /// z-index: Figma has no stacking property, so this is kept for Dev Mode handoff and hidden from pickers.
@@ -757,7 +761,7 @@ class AppDimensions {
 
   /// --opacity-50
   /// Opacity in % (CSS 0.5 = Figma 50), for layer opacity.
-  static const dimensionOpacity50 = 50;
+  static const dimensionOpacity56 = 56;
 
   /// --opacity-64
   /// Opacity in % (CSS 0.5 = Figma 50), for layer opacity.
